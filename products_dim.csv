@@ -1,0 +1,31 @@
+﻿product_id;product_name;category;brand
+1;Ordinateur portable;Informatique;Lenovo
+2;Clavier;Accessoires;Logitech
+3;Montre connectée;Téléphonie;Samsung
+4;Disque SSD;Informatique;Dell
+5;Ordinateur portable;Informatique;HP
+6;Smartphone;Téléphonie;Xiaomi
+7;Disque SSD;Informatique;HP
+8;Cafetière;Électroménager;LG
+9;Casque audio;Accessoires;Logitech
+10;Mixeur;Électroménager;LG
+11;Smartphone;Téléphonie;Apple
+12;Ordinateur portable;Informatique;Dell
+13;Imprimante;Informatique;Dell
+14;Casque audio;Accessoires;JBL
+15;Aspirateur;Électroménager;LG
+16;Disque SSD;Informatique;Dell
+17;Enceinte Bluetooth;Accessoires;Logitech
+18;Ordinateur portable;Informatique;Lenovo
+19;Tablette;Téléphonie;Samsung
+20;Smartphone;Téléphonie;Apple
+21;Chargeur;Accessoires;JBL
+22;Clavier;Accessoires;Sony
+23;Clavier;Accessoires;JBL
+24;Casque audio;Accessoires;JBL
+25;Montre connectée;Téléphonie;Xiaomi
+26;Smartphone;Téléphonie;Apple
+27;Mixeur;Électroménager;Philips
+28;Montre connectée;Téléphonie;Apple
+29;Écran;Informatique;HP
+30;Chargeur;Accessoires;Sony
