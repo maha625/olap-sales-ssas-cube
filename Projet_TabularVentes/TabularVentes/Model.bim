@@ -1,0 +1,385 @@
+{
+  "name": "SemanticModel",
+  "compatibilityLevel": 1200,
+  "model": {
+    "culture": "fr-FR",
+    "dataSources": [
+      {
+        "name": "SqlServer FZ VentesDW",
+        "connectionString": "Data Source=FZ;Integrated Security=SSPI;Persist Security Info=false;Provider=SQLOLEDB;Initial Catalog=VentesDW",
+        "impersonationMode": "impersonateServiceAccount",
+        "annotations": [
+          {
+            "name": "ConnectionEditUISource",
+            "value": "SqlServer"
+          }
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "name": "customers_dim",
+        "columns": [
+          {
+            "name": "customer_id",
+            "dataType": "int64",
+            "sourceColumn": "customer_id",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "name",
+            "dataType": "string",
+            "sourceColumn": "name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "gender",
+            "dataType": "string",
+            "sourceColumn": "gender",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "age",
+            "dataType": "int64",
+            "sourceColumn": "age",
+            "sourceProviderType": "Integer"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "customers_dim",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dbo].[customers_dim].*   FROM [dbo].[customers_dim] ",
+              "dataSource": "SqlServer FZ VentesDW"
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dbo].[customers_dim].*   FROM [dbo].[customers_dim] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "customers_dim"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dbo"
+          }
+        ]
+      },
+      {
+        "name": "date_dim",
+        "columns": [
+          {
+            "name": "date_id",
+            "dataType": "int64",
+            "sourceColumn": "date_id",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "full_date",
+            "dataType": "string",
+            "sourceColumn": "full_date",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "day",
+            "dataType": "int64",
+            "sourceColumn": "day",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "month",
+            "dataType": "int64",
+            "sourceColumn": "month",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "year",
+            "dataType": "int64",
+            "sourceColumn": "year",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "quarter",
+            "dataType": "int64",
+            "sourceColumn": "quarter",
+            "sourceProviderType": "Integer"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "date_dim",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dbo].[date_dim].*   FROM [dbo].[date_dim] ",
+              "dataSource": "SqlServer FZ VentesDW"
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dbo].[date_dim].*   FROM [dbo].[date_dim] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "date_dim"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dbo"
+          }
+        ]
+      },
+      {
+        "name": "products_dim",
+        "columns": [
+          {
+            "name": "product_id",
+            "dataType": "int64",
+            "sourceColumn": "product_id",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "product_name",
+            "dataType": "string",
+            "sourceColumn": "product_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "category",
+            "dataType": "string",
+            "sourceColumn": "category",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "brand",
+            "dataType": "string",
+            "sourceColumn": "brand",
+            "sourceProviderType": "WChar"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "products_dim",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dbo].[products_dim].*   FROM [dbo].[products_dim] ",
+              "dataSource": "SqlServer FZ VentesDW"
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dbo].[products_dim].*   FROM [dbo].[products_dim] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "products_dim"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dbo"
+          }
+        ]
+      },
+      {
+        "name": "sales_fact",
+        "columns": [
+          {
+            "name": "sale_id",
+            "dataType": "int64",
+            "sourceColumn": "sale_id",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "product_id",
+            "dataType": "int64",
+            "sourceColumn": "product_id",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "customer_id",
+            "dataType": "int64",
+            "sourceColumn": "customer_id",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "date_id",
+            "dataType": "int64",
+            "sourceColumn": "date_id",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "store_id",
+            "dataType": "int64",
+            "sourceColumn": "store_id",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "quantity",
+            "dataType": "int64",
+            "sourceColumn": "quantity",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "unit_price",
+            "dataType": "double",
+            "sourceColumn": "unit_price",
+            "sourceProviderType": "Numeric"
+          },
+          {
+            "name": "total_amount",
+            "dataType": "double",
+            "sourceColumn": "total_amount",
+            "sourceProviderType": "Numeric"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "sales_fact",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dbo].[sales_fact].*   FROM [dbo].[sales_fact] ",
+              "dataSource": "SqlServer FZ VentesDW"
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "CA Total",
+            "expression": " SUM(sales_fact[total_amount])"
+          },
+          {
+            "name": "Quantite Totale",
+            "expression": " SUM(sales_fact[quantity])"
+          },
+          {
+            "name": "Nombre Ventes",
+            "expression": " DISTINCTCOUNT(sales_fact[sale_id])"
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dbo].[sales_fact].*   FROM [dbo].[sales_fact] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "sales_fact"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dbo"
+          }
+        ]
+      },
+      {
+        "name": "store_dim",
+        "columns": [
+          {
+            "name": "store_id",
+            "dataType": "int64",
+            "sourceColumn": "store_id",
+            "sourceProviderType": "Integer"
+          },
+          {
+            "name": "store_name",
+            "dataType": "string",
+            "sourceColumn": "store_name",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "day",
+            "dataType": "string",
+            "sourceColumn": "day",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "city",
+            "dataType": "string",
+            "sourceColumn": "city",
+            "sourceProviderType": "WChar"
+          },
+          {
+            "name": "state",
+            "dataType": "string",
+            "sourceColumn": "state",
+            "sourceProviderType": "WChar"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "store_dim",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": " \t\t\t\tSELECT [dbo].[store_dim].*   FROM [dbo].[store_dim] ",
+              "dataSource": "SqlServer FZ VentesDW"
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": " \t\t\t\tSELECT [dbo].[store_dim].*   FROM [dbo].[store_dim] "
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "store_dim"
+          },
+          {
+            "name": "_TM_ExtProp_DbSchemaName",
+            "value": "dbo"
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "de4bd944-fbbb-4315-bb73-4b5eee243a04",
+        "fromTable": "sales_fact",
+        "fromColumn": "customer_id",
+        "toTable": "customers_dim",
+        "toColumn": "customer_id"
+      },
+      {
+        "name": "c398751d-91a0-428c-8d71-7506561b29f7",
+        "fromTable": "sales_fact",
+        "fromColumn": "product_id",
+        "toTable": "products_dim",
+        "toColumn": "product_id"
+      },
+      {
+        "name": "43d63a93-21c4-4e04-88a5-eb20f09d45e8",
+        "fromTable": "sales_fact",
+        "fromColumn": "date_id",
+        "toTable": "date_dim",
+        "toColumn": "date_id"
+      },
+      {
+        "name": "f79658f3-37cc-4327-a3ae-09824880ecea",
+        "fromTable": "sales_fact",
+        "fromColumn": "store_id",
+        "toTable": "store_dim",
+        "toColumn": "store_id"
+      }
+    ],
+    "annotations": [
+      {
+        "name": "ClientCompatibilityLevel",
+        "value": "400"
+      }
+    ]
+  },
+  "id": "SemanticModel"
+}
