@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\S5\\Data_Warehouse_et_Business_Intelligence\\projet\\olap-sales-ssas-cube\\PartieB\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2F299A2B-0058-124C-3FE6-81D90CE0393E}|PartieB\\PartieB.dwproj|D:\\S5\\Data_Warehouse_et_Business_Intelligence\\projet\\olap-sales-ssas-cube\\PartieB\\PartieB\\Cube_Ventes.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{2F299A2B-0058-124C-3FE6-81D90CE0393E}|PartieB\\PartieB.dwproj|solutionrelative:PartieB\\Cube_Ventes.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F299A2B-0058-124C-3FE6-81D90CE0393E}|PartieB\\PartieB.dwproj|D:\\S5\\Data_Warehouse_et_Business_Intelligence\\projet\\olap-sales-ssas-cube\\PartieB\\PartieB\\Products_Dim.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{2F299A2B-0058-124C-3FE6-81D90CE0393E}|PartieB\\PartieB.dwproj|solutionrelative:PartieB\\Products_Dim.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F299A2B-0058-124C-3FE6-81D90CE0393E}|PartieB\\PartieB.dwproj|D:\\S5\\Data_Warehouse_et_Business_Intelligence\\projet\\olap-sales-ssas-cube\\PartieB\\PartieB\\Customers_Dim.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{2F299A2B-0058-124C-3FE6-81D90CE0393E}|PartieB\\PartieB.dwproj|solutionrelative:PartieB\\Customers_Dim.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F299A2B-0058-124C-3FE6-81D90CE0393E}|PartieB\\PartieB.dwproj|D:\\S5\\Data_Warehouse_et_Business_Intelligence\\projet\\olap-sales-ssas-cube\\PartieB\\PartieB\\Date_Dim.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{2F299A2B-0058-124C-3FE6-81D90CE0393E}|PartieB\\PartieB.dwproj|solutionrelative:PartieB\\Date_Dim.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F299A2B-0058-124C-3FE6-81D90CE0393E}|PartieB\\PartieB.dwproj|D:\\S5\\Data_Warehouse_et_Business_Intelligence\\projet\\olap-sales-ssas-cube\\PartieB\\PartieB\\DSV_Ventes.dsv||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{2F299A2B-0058-124C-3FE6-81D90CE0393E}|PartieB\\PartieB.dwproj|solutionrelative:PartieB\\DSV_Ventes.dsv||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F299A2B-0058-124C-3FE6-81D90CE0393E}|PartieB\\PartieB.dwproj|D:\\S5\\Data_Warehouse_et_Business_Intelligence\\projet\\olap-sales-ssas-cube\\PartieB\\PartieB\\Store_Dim.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{2F299A2B-0058-124C-3FE6-81D90CE0393E}|PartieB\\PartieB.dwproj|solutionrelative:PartieB\\Store_Dim.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Customers_Dim.dim [Conception]",
+              "DocumentMoniker": "D:\\S5\\Data_Warehouse_et_Business_Intelligence\\projet\\olap-sales-ssas-cube\\PartieB\\PartieB\\Customers_Dim.dim",
+              "RelativeDocumentMoniker": "PartieB\\Customers_Dim.dim",
+              "ToolTip": "D:\\S5\\Data_Warehouse_et_Business_Intelligence\\projet\\olap-sales-ssas-cube\\PartieB\\PartieB\\Customers_Dim.dim [Conception]",
+              "RelativeToolTip": "PartieB\\Customers_Dim.dim [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-05T23:38:02.221Z",
+              "EditorCaption": " [Conception]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Date_Dim.dim [Conception]",
+              "DocumentMoniker": "D:\\S5\\Data_Warehouse_et_Business_Intelligence\\projet\\olap-sales-ssas-cube\\PartieB\\PartieB\\Date_Dim.dim",
+              "RelativeDocumentMoniker": "PartieB\\Date_Dim.dim",
+              "ToolTip": "D:\\S5\\Data_Warehouse_et_Business_Intelligence\\projet\\olap-sales-ssas-cube\\PartieB\\PartieB\\Date_Dim.dim [Conception]",
+              "RelativeToolTip": "PartieB\\Date_Dim.dim [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-05T22:46:34.554Z",
+              "EditorCaption": " [Conception]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cube_Ventes.cube [Conception]",
+              "DocumentMoniker": "D:\\S5\\Data_Warehouse_et_Business_Intelligence\\projet\\olap-sales-ssas-cube\\PartieB\\PartieB\\Cube_Ventes.cube",
+              "RelativeDocumentMoniker": "PartieB\\Cube_Ventes.cube",
+              "ToolTip": "D:\\S5\\Data_Warehouse_et_Business_Intelligence\\projet\\olap-sales-ssas-cube\\PartieB\\PartieB\\Cube_Ventes.cube [Conception]",
+              "RelativeToolTip": "PartieB\\Cube_Ventes.cube [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-05T21:19:44.249Z",
+              "EditorCaption": " [Conception]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Products_Dim.dim [Conception]",
+              "DocumentMoniker": "D:\\S5\\Data_Warehouse_et_Business_Intelligence\\projet\\olap-sales-ssas-cube\\PartieB\\PartieB\\Products_Dim.dim",
+              "RelativeDocumentMoniker": "PartieB\\Products_Dim.dim",
+              "ToolTip": "D:\\S5\\Data_Warehouse_et_Business_Intelligence\\projet\\olap-sales-ssas-cube\\PartieB\\PartieB\\Products_Dim.dim [Conception]",
+              "RelativeToolTip": "PartieB\\Products_Dim.dim [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-05T22:46:30.62Z",
+              "EditorCaption": " [Conception]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DSV_Ventes.dsv [Conception]",
+              "DocumentMoniker": "D:\\S5\\Data_Warehouse_et_Business_Intelligence\\projet\\olap-sales-ssas-cube\\PartieB\\PartieB\\DSV_Ventes.dsv",
+              "RelativeDocumentMoniker": "PartieB\\DSV_Ventes.dsv",
+              "ToolTip": "D:\\S5\\Data_Warehouse_et_Business_Intelligence\\projet\\olap-sales-ssas-cube\\PartieB\\PartieB\\DSV_Ventes.dsv [Conception]",
+              "RelativeToolTip": "PartieB\\DSV_Ventes.dsv [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-05T23:05:51.533Z",
+              "EditorCaption": " [Conception]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Store_Dim.dim [Conception]",
+              "DocumentMoniker": "D:\\S5\\Data_Warehouse_et_Business_Intelligence\\projet\\olap-sales-ssas-cube\\PartieB\\PartieB\\Store_Dim.dim",
+              "RelativeDocumentMoniker": "PartieB\\Store_Dim.dim",
+              "ToolTip": "D:\\S5\\Data_Warehouse_et_Business_Intelligence\\projet\\olap-sales-ssas-cube\\PartieB\\PartieB\\Store_Dim.dim [Conception]",
+              "RelativeToolTip": "PartieB\\Store_Dim.dim [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-05T22:45:07.842Z",
+              "EditorCaption": " [Conception]",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

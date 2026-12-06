@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\S5\\Data_Warehouse_et_Business_Intelligence\\projet\\olap-sales-ssas-cube\\PartieB\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2F299A2B-0058-124C-3FE6-81D90CE0393E}|PartieB\\PartieB.dwproj|D:\\S5\\Data_Warehouse_et_Business_Intelligence\\projet\\olap-sales-ssas-cube\\PartieB\\PartieB\\Cube_Ventes.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{2F299A2B-0058-124C-3FE6-81D90CE0393E}|PartieB\\PartieB.dwproj|solutionrelative:PartieB\\Cube_Ventes.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cube_Ventes.cube [Conception]",
+              "DocumentMoniker": "D:\\S5\\Data_Warehouse_et_Business_Intelligence\\projet\\olap-sales-ssas-cube\\PartieB\\PartieB\\Cube_Ventes.cube",
+              "RelativeDocumentMoniker": "PartieB\\Cube_Ventes.cube",
+              "ToolTip": "D:\\S5\\Data_Warehouse_et_Business_Intelligence\\projet\\olap-sales-ssas-cube\\PartieB\\PartieB\\Cube_Ventes.cube [Conception]",
+              "RelativeToolTip": "PartieB\\Cube_Ventes.cube [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-05T23:53:42.501Z",
+              "EditorCaption": " [Conception]",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

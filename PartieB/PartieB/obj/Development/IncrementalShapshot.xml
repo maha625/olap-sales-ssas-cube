@@ -1,0 +1,82 @@
+﻿<DeploymentSnapshot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Target>
+    <Database>CubeVentes_DB</Database>
+    <Server>localhost\MULTIDIM2</Server>
+    <ConnectionString>Data Source=localhost\MULTIDIM2;Timeout=0</ConnectionString>
+  </Target>
+  <Options>
+    <TransactionalDeployment>false</TransactionalDeployment>
+    <PartitionDeployment>DeployPartitions</PartitionDeployment>
+    <RoleDeployment>DeployRolesRetainMembers</RoleDeployment>
+    <ProcessingOption>Default</ProcessingOption>
+    <OutputScript></OutputScript>
+    <ImpactAnalysisFile></ImpactAnalysisFile>
+    <ConfigurationSettingsDeployment>Deploy</ConfigurationSettingsDeployment>
+    <OptimizationSettingsDeployment>Deploy</OptimizationSettingsDeployment>
+    <WriteBackTableCreation>UseExisting</WriteBackTableCreation>
+  </Options>
+  <Snapshot>
+    <ObjectSnapshots>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.RelationalDataSource</Type>
+        <TimeStamp>IkNlkmf6OpxjytYBb+Ges1P2EiU=05/déc./2026 22:51:0405/déc./2026 20:16:44</TimeStamp>
+        <ID>
+          <String>DESKTOP-T07F87G</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>ag33fKEEdJYcAE0mS52G1thUqT4=05/déc./2026 23:13:2805/déc./2026 20:26:54</TimeStamp>
+        <ID>
+          <String>DSV_Ventes</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>1Fpx7HwLnzlTc5KnfQ3lbmEPNh8=05/déc./2026 20:49:4505/déc./2026 20:46:59</TimeStamp>
+        <ID>
+          <String>Customers_Dim</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>RGe95Bc3zbfY3U19HLHjSA8YiKs=05/déc./2026 23:20:1305/déc./2026 20:47:22</TimeStamp>
+        <ID>
+          <String>Date_Dim</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>Fnjvqe3Zg/JKUDpM1vqzvuDOdnc=05/déc./2026 21:18:2905/déc./2026 20:47:44</TimeStamp>
+        <ID>
+          <String>Products_Dim</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>BmCzfUC/4Bu9T6XBhrQYVHWrcPU=05/déc./2026 22:46:0505/déc./2026 20:48:05</TimeStamp>
+        <ID>
+          <String>Store_Dim</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>+iN1ou4w8klC40ld45HZ3F01kqY=05/déc./2026 23:13:2805/déc./2026 21:19:43Ow1QhwmWlazRvjEJH+NGRc1qrg0=05/déc./2026 21:57:4705/déc./2026 21:19:43</TimeStamp>
+        <ID>
+          <String>DSV_Ventes</String>
+        </ID>
+      </ObjectSnapshot>
+    </ObjectSnapshots>
+    <DatabaseSnapshot>
+      <Type>Microsoft.AnalysisServices.Database</Type>
+      <TimeStamp>0Jd9F0EnPVdmlG0XIwLkSKW8ghQ=05/déc./2026 19:24:1605/déc./2026 19:24:16</TimeStamp>
+      <ID>
+        <String>CubeVentes_DB</String>
+      </ID>
+    </DatabaseSnapshot>
+    <Granularity>Coarse</Granularity>
+  </Snapshot>
+  <AssemblyLocations />
+  <ProcessingComplete>true</ProcessingComplete>
+  <LastDeployed>2026-12-05T23:21:10.823333Z</LastDeployed>
+</DeploymentSnapshot>
