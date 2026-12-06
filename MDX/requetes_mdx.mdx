@@ -1,0 +1,39 @@
+-- 1. Roll-up : CA par année
+SELECT
+    { [Measures].[CA Total] } ON COLUMNS,
+    NON EMPTY [Date_Dim].[Year].[Year].MEMBERS ON ROWS
+FROM [Cube_Ventes];
+
+-- 2. Drill-down : CA annuel par trimestre puis par mois
+SELECT
+    { [Measures].[CA Total] } ON COLUMNS,
+    NON EMPTY
+    (
+        [Date_Dim].[Year].[Year].MEMBERS *
+        [Date_Dim].[Quarter].[Quarter].MEMBERS *
+        [Date_Dim].[Month].[Month].MEMBERS
+    ) ON ROWS
+FROM [Cube_Ventes];
+
+-- 3. Slice : Ventes pour l'année 2025
+SELECT
+    { [Measures].[CA Total] } ON COLUMNS,
+    NON EMPTY [Products_Dim].[Category].[Category].MEMBERS ON ROWS
+FROM [Cube_Ventes]
+WHERE ( [Date_Dim].[Year].[2025] );
+
+-- 4. Dice : Deux catégories dans deux villes sélectionnées
+SELECT
+    { [Measures].[CA Total] } ON COLUMNS,
+    NON EMPTY
+    (
+        { [Products_Dim].[Category].[Accessoires], [Products_Dim].[Category].[Informatique] } *
+        { [Store_Dim].[City].[Fes], [Store_Dim].[City].[Rabat] }
+    ) ON ROWS
+FROM [Cube_Ventes];
+
+-- 5. CA par catégorie de produit
+SELECT
+    { [Measures].[CA Total] } ON COLUMNS,
+    NON EMPTY [Products_Dim].[Category].[Category].MEMBERS ON ROWS
+FROM [Cube_Ventes];
