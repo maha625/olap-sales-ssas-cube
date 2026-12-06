@@ -1,4 +1,4 @@
-﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="078f112e-6d0d-450d-b03a-295c6ebddf57" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="534e7f9d-db21-48a3-8e92-7e81f98aa13e" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
   <ID>DSV_Ventes</ID>
   <Name>Cube_Ventes</Name>
   <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
@@ -8,7 +8,7 @@
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
       <Value>
         <dds xmlns="">
-          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="20" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-2830" scrolltop="-347" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="75" x="18380" y="0" backcolor="16119285" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="20" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-2830" scrolltop="-347" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="75" x="15963" y="12647" backcolor="16119285" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
             <font>
               <ddsxmlobjectstreamwrapper binary="01000000900180380100065461686f6d61" />
             </font>
@@ -185,83 +185,94 @@
   <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
   <State>Unprocessed</State>
   <Dimensions>
-    <Dimension dwd:design-time-name="55dbd540-144a-40f7-a398-edb503098e77">
+    <Dimension dwd:design-time-name="244a9aef-aeb5-44c3-85a6-72775b787266">
       <ID>Customers_Dim</ID>
       <Name>Customers_Dim</Name>
       <DimensionID>Customers_Dim</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="31e8937e-1c04-48d1-9f1e-39f453e1bc0f">
+        <Attribute dwd:design-time-name="6b6774d3-fe25-48aa-9fae-21b690a75201">
           <AttributeID>Customer Id</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="735be5cf-9e14-429d-81ba-2bf863f63904">
+        <Attribute dwd:design-time-name="ba1229e2-a77e-4c48-8ce2-49d5084d015d">
           <AttributeID>Name</AttributeID>
         </Attribute>
       </Attributes>
     </Dimension>
-    <Dimension dwd:design-time-name="c85963b8-b70e-42ee-9ca0-17b9e5189bb3">
+    <Dimension dwd:design-time-name="fe76688a-7eb1-4332-9eba-19de4c9551b8">
       <ID>Date_Dim</ID>
       <Name>Date_Dim</Name>
       <DimensionID>Date_Dim</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="d26cc541-2491-40d9-bd14-0654bf09315f">
+        <Attribute dwd:design-time-name="b1d2e278-bdcd-4562-9b3d-24d3225a8791">
           <AttributeID>Date Id</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="f173719d-cf09-479c-88ba-cb2e5e27dacc">
+        <Attribute dwd:design-time-name="8bf9f2f7-cc0c-4050-b0cd-b271b5a49abd">
           <AttributeID>Full Date</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="1eef22b3-e834-4279-94ab-e7efe36547a8">
+        <Attribute dwd:design-time-name="f9b4c5fa-d5a1-4d10-b9ab-efcd3c43f685">
           <AttributeID>Year</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="c56581b4-565e-48df-834b-b90f655f59b8">
+        <Attribute dwd:design-time-name="9015d5d7-1f21-4d7c-82fd-b299938b6bb5">
           <AttributeID>Quarter</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="aff4a379-0f41-4b5d-a109-2e5143e20ebf">
+        <Attribute dwd:design-time-name="febbf089-89ce-4cee-8b25-ec944b8028ea">
           <AttributeID>Month</AttributeID>
         </Attribute>
       </Attributes>
       <Hierarchies>
-        <Hierarchy dwd:design-time-name="9b46503f-9303-4871-beab-5465ff075489">
+        <Hierarchy dwd:design-time-name="79b61e12-268d-49b8-ad0b-c54f1a050ac7">
           <HierarchyID>Hiérarchie</HierarchyID>
         </Hierarchy>
       </Hierarchies>
     </Dimension>
-    <Dimension dwd:design-time-name="a54cdc1b-d77a-4428-a77b-4199335a79a3">
+    <Dimension dwd:design-time-name="64037b8d-469a-4ff0-8e34-046ef360fddf">
       <ID>Products_Dim</ID>
       <Name>Products_Dim</Name>
       <DimensionID>Products_Dim</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="9e94c823-a672-44ba-be1f-f53e65e9c7b0">
+        <Attribute dwd:design-time-name="9d7c8f07-8857-4060-bf4d-21ab28e578c4">
           <AttributeID>Product Id</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="2b39fa5c-395f-4a52-8139-7704e503b1fc">
+        <Attribute dwd:design-time-name="54d5dffc-0838-4ae3-80fa-d51db3e9db33">
           <AttributeID>Product Name</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="f3c0c0bf-c57a-4e0d-a444-53bf86ec054d">
+        <Attribute dwd:design-time-name="b0c2669d-a7a2-4e79-9481-9e487a139dc6">
           <AttributeID>Category</AttributeID>
         </Attribute>
       </Attributes>
       <Hierarchies>
-        <Hierarchy dwd:design-time-name="8621a5d8-e613-4d80-a943-cc7143ef7a23">
+        <Hierarchy dwd:design-time-name="8c6fced3-1c31-4583-80c7-049f90b91cf3">
           <HierarchyID>Hiérarchie</HierarchyID>
         </Hierarchy>
       </Hierarchies>
     </Dimension>
-    <Dimension dwd:design-time-name="2bcf2c04-8ebc-4c4e-8a4b-4fa543b88dc3">
+    <Dimension dwd:design-time-name="726ccc07-0c9a-4f27-a66b-0428f3046290">
       <ID>Store_Dim</ID>
       <Name>Store_Dim</Name>
       <DimensionID>Store_Dim</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="9d0d3359-27b3-4a04-b89e-9e5e3ae77f6c">
+        <Attribute dwd:design-time-name="32b251b2-3799-48f2-967a-9f7494286eb4">
           <AttributeID>Store Id</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="9ea36756-a2c1-4643-ad54-921d4ab154bd">
+        <Attribute dwd:design-time-name="2081f44e-3242-4694-a0ab-f476e944b99f">
           <AttributeID>Store Name</AttributeID>
         </Attribute>
+        <Attribute dwd:design-time-name="4ffd76ca-3c1a-4f20-b1f6-87c64286f922">
+          <AttributeID>City</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6be19527-f142-4255-8256-37aab6554b40">
+          <AttributeID>State</AttributeID>
+        </Attribute>
       </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="7e04288d-d3ac-4a99-8c69-192c73187a26">
+          <HierarchyID>Hiérarchie</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
     </Dimension>
   </Dimensions>
   <MeasureGroups>
-    <MeasureGroup dwd:design-time-name="0a127ea0-c1b6-49f5-9390-f06e36fdf47e">
+    <MeasureGroup dwd:design-time-name="3b829f00-cf1e-4a36-8a6d-6471ebbcb0da">
       <ID>Sales Fact</ID>
       <Name>Sales Fact</Name>
       <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
@@ -269,68 +280,68 @@
       <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
       <State>Unprocessed</State>
       <Measures>
-        <Measure dwd:design-time-name="34c55a35-4e59-46ff-9ab8-7a25f1feab0f">
+        <Measure dwd:design-time-name="3cbc4deb-b798-4511-b909-efd02c4816e8">
           <ID>Quantity</ID>
           <Name>Quantity</Name>
-          <Source dwd:design-time-name="77b6c10d-5c62-4294-ae5a-6ebaac2dc7bd">
+          <Source dwd:design-time-name="53c074b7-d829-49a5-8501-b19bb7408d19">
             <DataType>Integer</DataType>
-            <Source xsi:type="ColumnBinding" dwd:design-time-name="f5b37f6e-d0dc-43c3-a484-e48eaa12cf30">
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="e656a423-56e2-40db-a8cb-099a75147901">
               <TableID>dbo_sales_fact</TableID>
               <ColumnID>quantity</ColumnID>
             </Source>
           </Source>
         </Measure>
-        <Measure dwd:design-time-name="367697ee-b162-47a8-a60a-f936a1c87600">
+        <Measure dwd:design-time-name="f404def3-8214-4c0a-9d87-d869ef203686">
           <ID>Unit Price</ID>
           <Name>Unit Price</Name>
-          <Source dwd:design-time-name="ec4d4936-86f0-43f5-b388-84c3cfb9ea09">
+          <Source dwd:design-time-name="541d2eb7-1d5f-4651-92a9-53325b953186">
             <DataType>Double</DataType>
-            <Source xsi:type="ColumnBinding" dwd:design-time-name="1f69bf66-c08c-4f0c-9267-66d8d22058ac">
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="2d16d8d5-79e6-47c7-b2fb-6890a359cc3b">
               <TableID>dbo_sales_fact</TableID>
               <ColumnID>unit_price</ColumnID>
             </Source>
           </Source>
         </Measure>
-        <Measure dwd:design-time-name="78c17676-e49f-4f16-80a0-712902638ad1">
+        <Measure dwd:design-time-name="10e565eb-a39f-4c2d-815b-35891e0db6c9">
           <ID>Total Amount</ID>
           <Name>Total Amount</Name>
-          <Source dwd:design-time-name="f919579b-7e78-4c25-a5b2-b76c111780ba">
+          <Source dwd:design-time-name="743e04a2-f984-46a4-a5e5-8caa750041c1">
             <DataType>Double</DataType>
-            <Source xsi:type="ColumnBinding" dwd:design-time-name="ff8775ed-9737-40e1-bca7-2adee7d505dc">
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="f06e0002-72be-4986-9bd9-13420fb0cf50">
               <TableID>dbo_sales_fact</TableID>
               <ColumnID>total_amount</ColumnID>
             </Source>
           </Source>
         </Measure>
-        <Measure dwd:design-time-name="4f5bca4a-232e-41ff-83e6-c1f686ed101b">
+        <Measure dwd:design-time-name="3f1b1328-edb8-4f8e-ac01-906a497dfe4e">
           <ID>Sales Fact Nombre</ID>
           <Name>Sales Fact Nombre</Name>
           <AggregateFunction>Count</AggregateFunction>
-          <Source dwd:design-time-name="559f851d-706a-4961-bb44-27fb04dc882a">
+          <Source dwd:design-time-name="41e6b129-3021-4385-a706-56731f79a60e">
             <DataType>Integer</DataType>
             <DataSize>4</DataSize>
-            <Source xsi:type="RowBinding" dwd:design-time-name="be02bc2a-3d6f-454a-b1bb-f85b21c0610d">
+            <Source xsi:type="RowBinding" dwd:design-time-name="fcd78d88-03b7-41f4-af1e-2b9cf16e71e7">
               <TableID>dbo_sales_fact</TableID>
             </Source>
           </Source>
         </Measure>
-        <Measure dwd:design-time-name="8709968f-fdae-471b-b35f-9e0a2ed0cf05">
+        <Measure dwd:design-time-name="517c1b32-7e2e-4a4e-9924-f0bc31b92160">
           <ID>Total Amount - Sales Fact</ID>
           <Name>CA Total</Name>
-          <Source dwd:design-time-name="35ab7b89-a14a-405e-ad68-212c4e058a72">
+          <Source dwd:design-time-name="5b3ab45a-2f78-43e6-9e3e-a2817b4a086a">
             <DataType>Double</DataType>
-            <Source xsi:type="ColumnBinding" dwd:design-time-name="33ce31cf-550a-42f2-821b-b67c10f8a1a0">
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="7c73d4ba-8b08-47d3-8131-5b45dbafc6cd">
               <TableID>dbo_sales_fact</TableID>
               <ColumnID>total_amount</ColumnID>
             </Source>
           </Source>
         </Measure>
-        <Measure dwd:design-time-name="4f5e81b9-668c-4710-b0e1-457bf0c2bdbd">
+        <Measure dwd:design-time-name="7578b0fc-61d8-4daf-b6a8-b77123fd9d5f">
           <ID>Quantity - Sales Fact</ID>
           <Name>Quantité totale</Name>
-          <Source dwd:design-time-name="e607928e-93aa-46e9-b0c4-f9e0f9fd0b40">
+          <Source dwd:design-time-name="9d3320aa-11ba-4d11-a562-204053801d05">
             <DataType>Integer</DataType>
-            <Source xsi:type="ColumnBinding" dwd:design-time-name="b42fdeb2-2051-48d4-87bb-aad0e94df33f">
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="6ec2184b-4718-4d42-96b6-1b9b5644d223">
               <TableID>dbo_sales_fact</TableID>
               <ColumnID>quantity</ColumnID>
             </Source>
@@ -340,15 +351,15 @@
       <StorageMode>Molap</StorageMode>
       <ProcessingMode>Regular</ProcessingMode>
       <Dimensions>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="359d49ef-83d3-48b1-883b-363b0b19052f">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="e759ee28-6dcc-4d18-aa56-1dc4d471a951">
           <CubeDimensionID>Customers_Dim</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="751f7776-b67c-4dd3-90c3-0b2bb07af1f7">
+            <Attribute dwd:design-time-name="99a571ca-ed48-4d0c-a3d5-6f448830427a">
               <AttributeID>Customer Id</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="23b95fd9-3780-4d8c-85a6-7f001dea39f8">
+                <KeyColumn dwd:design-time-name="8c38c250-5bf7-4151-ac68-a9bf13890e45">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="29b47a90-9516-4ce2-b6bd-4971637794ad">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="994c3b4a-46fa-40e0-92e9-d681b528ecf5">
                     <TableID>dbo_sales_fact</TableID>
                     <ColumnID>customer_id</ColumnID>
                   </Source>
@@ -358,15 +369,15 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="1d182b86-c88e-4ffa-8654-30d0c852ebe3">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="8a66ce18-9f33-451d-85eb-811c7180b81e">
           <CubeDimensionID>Date_Dim</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="c2b778b7-d31c-4289-9c3c-43c3604c7e8d">
+            <Attribute dwd:design-time-name="9a851e45-507d-4ed8-8017-6f25565a46e2">
               <AttributeID>Date Id</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="c7c29be4-0ad9-4853-ae30-e04815d8b000">
+                <KeyColumn dwd:design-time-name="9b562512-b00d-4e69-9718-f705b65df8a8">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="1ca54630-ce6b-4ae1-be73-fc040e3c7be1">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="05742152-cd44-4f17-ae20-54b29c26b0b6">
                     <TableID>dbo_sales_fact</TableID>
                     <ColumnID>date_id</ColumnID>
                   </Source>
@@ -376,15 +387,15 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="1af01740-6577-4422-b06f-4686c927d7de">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="5dc81825-4b1f-428e-9431-f7d9afa69c34">
           <CubeDimensionID>Products_Dim</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="d85eafc7-9808-416d-94c3-0dd752866d7e">
+            <Attribute dwd:design-time-name="f25a24d5-1fea-41c2-9de4-8b391b1322b5">
               <AttributeID>Product Id</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="a3e874cc-6896-46b9-816f-149928ec5ef6">
+                <KeyColumn dwd:design-time-name="9f961703-83a5-41f1-bbb1-97eb1639c0c7">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="85c62cde-6395-49a8-8056-7cee6775041d">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="f8532d6b-b6e5-49d7-96c7-d112c9b1a336">
                     <TableID>dbo_sales_fact</TableID>
                     <ColumnID>product_id</ColumnID>
                   </Source>
@@ -394,15 +405,15 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="1b578b24-4073-4d67-b2c4-3bf00086adf5">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="6a89bb95-6aa7-49eb-9f1c-c1f6f0355210">
           <CubeDimensionID>Store_Dim</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="178c9bec-135d-474f-8ba0-35b5b9207da8">
+            <Attribute dwd:design-time-name="94028b11-62c1-45b6-b394-d87e09b9f453">
               <AttributeID>Store Id</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="f1c1bf11-b927-4f44-b80c-00a9735bf4d6">
+                <KeyColumn dwd:design-time-name="ebe7b3a0-0173-4444-9c17-d43843a8ef84">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="67010271-54b5-45b6-b764-eedba2f9775c">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="a7735871-f757-4e42-97ab-a70153bb3139">
                     <TableID>dbo_sales_fact</TableID>
                     <ColumnID>store_id</ColumnID>
                   </Source>
@@ -415,7 +426,7 @@
       </Dimensions>
       <Partitions />
     </MeasureGroup>
-    <MeasureGroup dwd:design-time-name="37f6ec4f-9a7b-4437-9776-67db0d5ee100">
+    <MeasureGroup dwd:design-time-name="bf5131c3-c832-45c2-ab65-68d7e4bedcc9">
       <ID>Sales Fact 1</ID>
       <Name>Sales Fact 1</Name>
       <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
@@ -423,14 +434,14 @@
       <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
       <State>Unprocessed</State>
       <Measures>
-        <Measure dwd:design-time-name="ecbd3584-1a9e-4785-b1cf-0694730b2cff">
+        <Measure dwd:design-time-name="c918f119-c3c0-4908-aef5-e72f833a4839">
           <ID>Sale Id Distinct Count</ID>
           <Name>Nombre de ventes</Name>
           <AggregateFunction>DistinctCount</AggregateFunction>
           <DataType>Integer</DataType>
-          <Source dwd:design-time-name="dfa6ff8a-f502-40a6-93e5-153d2a351e46">
+          <Source dwd:design-time-name="ec579700-c791-4569-a1a2-239f80c74994">
             <DataType>Integer</DataType>
-            <Source xsi:type="ColumnBinding" dwd:design-time-name="1ab40475-3993-43d1-b95d-721cec3a92d7">
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="9018e228-c091-432b-a89d-c04420d2714c">
               <TableID>dbo_sales_fact</TableID>
               <ColumnID>sale_id</ColumnID>
             </Source>
@@ -440,15 +451,15 @@
       <StorageMode>Molap</StorageMode>
       <ProcessingMode>Regular</ProcessingMode>
       <Dimensions>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="eb4799fa-1ce8-45d1-b1fc-412c43db3314">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="262aa01d-3d0a-408e-bed9-d2e30222ef7b">
           <CubeDimensionID>Customers_Dim</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="ef78b938-9344-46f2-a74f-80c2d99865f2">
+            <Attribute dwd:design-time-name="07c118d5-d149-4d97-9783-b41c1591698b">
               <AttributeID>Customer Id</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="9594f099-041c-401d-adde-9c999eff6713">
+                <KeyColumn dwd:design-time-name="2dd89e87-d6e4-4425-9698-8071f31619dc">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="3d18a061-76c4-407a-a858-faec5c431416">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="4246accf-6a41-4920-bd1c-e9953ff37200">
                     <TableID>dbo_sales_fact</TableID>
                     <ColumnID>customer_id</ColumnID>
                   </Source>
@@ -458,15 +469,15 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="5ba6fc5a-aaa4-453e-8a8e-0f6c2bc3bbfe">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="05733f63-16b7-4e08-bfd0-23252c8cb47f">
           <CubeDimensionID>Date_Dim</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="30a10181-fbd1-4912-87d8-2c0316094e26">
+            <Attribute dwd:design-time-name="f605f056-be36-42b7-a1e3-1a6b978f8dc7">
               <AttributeID>Date Id</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="0e53ea70-e137-431a-872a-5957b40ee96a">
+                <KeyColumn dwd:design-time-name="3096970e-a4f1-4ebd-beb0-6a6e564281bf">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="1dc5dd64-0a60-4724-9e90-be151f2dc3fd">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="0bbee2b4-db61-4f07-947a-02b34e4edfd9">
                     <TableID>dbo_sales_fact</TableID>
                     <ColumnID>date_id</ColumnID>
                   </Source>
@@ -476,15 +487,15 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="77552c7c-36ea-4790-b57b-9e2e57c71ed5">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="d680b94b-b7e2-491f-bb07-e2e7d9215128">
           <CubeDimensionID>Products_Dim</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="1fede9d3-f674-44f1-a5c8-e9e05d44f673">
+            <Attribute dwd:design-time-name="3a46e172-91d9-4b4a-88d0-879163189f9a">
               <AttributeID>Product Id</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="8d5cd8b2-6d23-4e54-ad9b-f76e89412436">
+                <KeyColumn dwd:design-time-name="391b6559-ce70-492f-803c-9e27bbe64fe7">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="24b72801-9dd4-463a-a7d2-cfdfdf9746e2">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="38fa9f79-bf31-4c83-ba84-f0caee3cd749">
                     <TableID>dbo_sales_fact</TableID>
                     <ColumnID>product_id</ColumnID>
                   </Source>
@@ -494,15 +505,15 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="46557a8e-82b8-49e0-9cb3-a86aeaf333e7">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="9e479e16-a2fa-4619-946d-38d692910f86">
           <CubeDimensionID>Store_Dim</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="1133304f-5f33-41fd-bbe7-72434e7efbf1">
+            <Attribute dwd:design-time-name="bb1d4c07-204c-4c69-836f-a08aab0670d8">
               <AttributeID>Store Id</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="185463f2-154c-47f4-8119-ca142eb3d8cc">
+                <KeyColumn dwd:design-time-name="63492e39-9720-4f9c-866f-f82bb3c27a37">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="da31f06a-5605-458c-840f-f3a72badc0d6">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="4217d352-32e8-450b-ae70-a1d3b9679bfa">
                     <TableID>dbo_sales_fact</TableID>
                     <ColumnID>store_id</ColumnID>
                   </Source>
@@ -516,7 +527,7 @@
       <Partitions />
     </MeasureGroup>
   </MeasureGroups>
-  <Source dwd:design-time-name="c08e0007-90f4-4f3b-b137-f8c7cf186fee">
+  <Source dwd:design-time-name="b2a55da9-a594-4a43-b0cf-85ab513afbb3">
     <DataSourceViewID>DSV_Ventes</DataSourceViewID>
   </Source>
 </Cube>

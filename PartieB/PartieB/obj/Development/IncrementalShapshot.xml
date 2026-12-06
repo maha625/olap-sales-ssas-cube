@@ -19,7 +19,7 @@
     <ObjectSnapshots>
       <ObjectSnapshot>
         <Type>Microsoft.AnalysisServices.RelationalDataSource</Type>
-        <TimeStamp>IkNlkmf6OpxjytYBb+Ges1P2EiU=05/déc./2026 22:51:0405/déc./2026 20:16:44</TimeStamp>
+        <TimeStamp>IkNlkmf6OpxjytYBb+Ges1P2EiU=06/déc./2026 00:58:0905/déc./2026 20:16:44</TimeStamp>
         <ID>
           <String>DESKTOP-T07F87G</String>
         </ID>
@@ -54,14 +54,14 @@
       </ObjectSnapshot>
       <ObjectSnapshot>
         <Type>Microsoft.AnalysisServices.Dimension</Type>
-        <TimeStamp>BmCzfUC/4Bu9T6XBhrQYVHWrcPU=05/déc./2026 22:46:0505/déc./2026 20:48:05</TimeStamp>
+        <TimeStamp>k0WmPjOYu+8FDpY/ix7stUCSiDM=06/déc./2026 01:53:1005/déc./2026 20:48:05</TimeStamp>
         <ID>
           <String>Store_Dim</String>
         </ID>
       </ObjectSnapshot>
       <ObjectSnapshot>
         <Type>Microsoft.AnalysisServices.Cube</Type>
-        <TimeStamp>+iN1ou4w8klC40ld45HZ3F01kqY=05/déc./2026 23:13:2805/déc./2026 21:19:43Ow1QhwmWlazRvjEJH+NGRc1qrg0=05/déc./2026 21:57:4705/déc./2026 21:19:43</TimeStamp>
+        <TimeStamp>4KxqCy035lvzEmlkgxVrFJy6Mp0=06/déc./2026 01:53:1005/déc./2026 21:19:43Ow1QhwmWlazRvjEJH+NGRc1qrg0=05/déc./2026 21:57:4705/déc./2026 21:19:43</TimeStamp>
         <ID>
           <String>DSV_Ventes</String>
         </ID>
@@ -78,5 +78,5 @@
   </Snapshot>
   <AssemblyLocations />
   <ProcessingComplete>true</ProcessingComplete>
-  <LastDeployed>2026-12-05T23:21:10.823333Z</LastDeployed>
+  <LastDeployed>2026-12-06T01:53:16.35Z</LastDeployed>
 </DeploymentSnapshot>
