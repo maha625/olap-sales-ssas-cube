@@ -356,6 +356,27 @@ Avec une connexion dynamique à un cube, seuls les champs définis dans SSAS son
 Les avertissements de bonnes pratiques (relations *Rigid*, hiérarchies d'attributs visibles, absence de dimension de type *Time*, fournisseur OLE DB non pris en charge) ne bloquent pas le déploiement.
 
 \---
+## Modèle Tabulaire SSAS (`TabularVentes`) et visualisation Power BI
+
+Le dossier `Projet_TabularVentes/` contient le modèle tabulaire construit avec SQL Server Analysis Services (mode Tabulaire) sur le Data Warehouse relationnel (`VentesDW`) :
+
+- **Tables importées** : `sales_fact` (table de faits), `products_dim`, `customers_dim`, `date_dim` et `store_dim`.
+- **Relations** : schéma en étoile reliant `sales_fact` aux tables de dimensions via leurs clés respectives (`product_id`, `customer_id`, `date_id`, `store_id`).
+- **Mesures DAX** :
+  - `CA Total = SUM(sales_fact[total_amount])`
+  - `Nombre Ventes = DISTINCTCOUNT(sales_fact[sale_id])`
+  - `Quantite Totale = SUM(sales_fact[quantity])`
+- **Visualisation** : le fichier `visualisation_partieB.pbix` exploite le modèle tabulaire pour analyser les ventes (CA par catégorie de produit, par ville, par année et nombre de ventes par magasin).
+
+## Exploitation du cube avec MDX (`MDX/`)
+
+Le dossier `MDX/` regroupe le script `requetes_mdx.mdx` ainsi que les captures d'exécution réalisées sous SSMS sur l'instance multidimensionnelle:
+
+- **Roll-up** : regroupement du chiffre d'affaires total (`[Measures].[CA Total]`) par année (`[Date_Dim].[Year].[Year]`) (`MDX_Roll_up_CA_Total_par_annee_Cube_Ventes.png`).
+- **Drill-down** : détail du CA annuel par trimestre (`[Date_Dim].[Quarter].[Quarter]`) puis par mois (`[Date_Dim].[Month].[Month]`) (`Drill_down_CA_annee_trimestre_mois.png`).
+- **Slice** : filtrage des ventes sur l'année `2025` via la clause `WHERE` (`Slice_ventes_annee_2025.png`).
+- **Dice** : analyse croisée de deux catégories (`Accessoires`, `Informatique`) sur deux villes (`Fes`, `Rabat`) (`Dice_Accessoires_Informatique_Fes_Rabat.png`).
+- **CA par catégorie de produit** : affichage du chiffre d'affaires total par catégorie (`CA_par_categorie_de_produit.png`).
 
 ## Auteur
 
