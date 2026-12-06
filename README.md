@@ -353,8 +353,6 @@ Avec une connexion dynamique à un cube, seuls les champs définis dans SSAS son
 |`Une clé d'attribut en double a été trouvée` sur `Quarter` ou `Month`|`date\_dim` a une ligne par jour : clé non unique, ou nom différent pour une même clé|Clés uniques via les calculs nommés `quarter\_key` et `month\_key` (section 3) ; la clé de `Year` doit être `year` seul|
 |Un attribut lit plus de colonnes que prévu dans le journal de traitement|Clé composite résiduelle sur un attribut lié|Ne garder qu'une seule colonne dans `KeyColumns`|
 |Triangle jaune sur une hiérarchie|Relations d'attributs absentes ou à l'envers|Relier du niveau le plus fin vers le plus large (`Mois → Trimestre → Année`, `Produit → Catégorie`)|
-|`City` absente dans Power BI|Attribut non ajouté à la dimension|Ajouter `city` et `state` à `Store\_Dim`, redéployer, actualiser Power BI|
-
 Les avertissements de bonnes pratiques (relations *Rigid*, hiérarchies d'attributs visibles, absence de dimension de type *Time*, fournisseur OLE DB non pris en charge) ne bloquent pas le déploiement.
 
 \---
